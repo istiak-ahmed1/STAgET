@@ -1,4 +1,4 @@
-# STAgET
+# STAgET: Summary Table generator of Common Agricultural Experimental Trial
 
 An R package for analysing the most common agricultural field-experiment
 designs. Every design function analyses one or more response variables
