@@ -1,0 +1,24 @@
+Package: STAgET
+Type: Package
+Title: Summary Table generator of Common Agricultural Experimental Trial
+Version: 0.1.0
+Authors@R: person("Istiak Ahmed", email = "istiak@bari.gov.bd", role = c("aut", "cre"))
+Maintainer: Istiak Ahmed <istiak@bari.gov.bd>
+Description: Tools for analysing data from common agricultural field-experiment
+    designs, including Completely Randomized Design (CRD), Randomized Complete
+    Block Design (RCBD), Split-plot, Split-split-plot, Strip-plot,
+    Strip-split-plot, Latin Square Design, and Augmented RCBD. Each design
+    function analyses one or more response variables (traits) at once,
+    returning ANOVA summaries and grouped, letter-annotated treatment-mean
+    tables ready for export to Excel via export_results().
+License: GPL-3
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.1
+Imports:
+    agricolae,
+    writexl,
+    stats,
+    utils
+Suggests:
+    testthat (>= 3.0.0)
