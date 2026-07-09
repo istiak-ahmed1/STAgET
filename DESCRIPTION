@@ -22,3 +22,5 @@ Imports:
     utils
 Suggests:
     testthat (>= 3.0.0)
+URL: https://github.com/istiak-ahmed1/STAgET
+BugReports: https://github.com/istiak-ahmed1/STAgET/issues
